@@ -1,0 +1,16 @@
+{
+  "name": "gas_monitoring",
+  "version": "1.0.0",
+  "description": "Gas monitoring system with React frontend and Node.js/PostgreSQL backend",
+  "scripts": {
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install",
+    "client": "cd client && npm start",
+    "server": "cd server && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "cd client && npm run build",
+    "db:migrate": "cd server && npm run db:migrate"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
